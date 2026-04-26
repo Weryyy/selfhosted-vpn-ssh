@@ -1,0 +1,13 @@
+[Interface]
+# IP del móvil dentro de la VPN
+Address = 10.8.0.2/24
+DNS = 1.1.1.1
+PrivateKey = <MOBILE_PRIVATE_KEY>
+
+[Peer]
+# PC servidor
+PublicKey = <SERVER_PUBLIC_KEY>
+PresharedKey = <PRESHARED_KEY>
+Endpoint = <TU_IP_PUBLICA_O_DDNS>:51820
+AllowedIPs = 10.8.0.0/24
+PersistentKeepalive = 25

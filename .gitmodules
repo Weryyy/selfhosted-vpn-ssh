@@ -1,0 +1,3 @@
+[submodule "termix-app"]
+	path = termix-app
+	url = https://github.com/Termix-SSH/Termix

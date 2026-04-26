@@ -1,0 +1,24 @@
+# ─── Claves privadas y datos sensibles ───────────────────────────────────────
+wg-configs/server_private.key
+wg-configs/mobile_private.key
+wg-configs/preshared.key
+wg-configs/wg0.conf
+wg-configs/mobile.conf
+wg-configs/mobile-qr.png
+wg-configs/ssh_movil
+wg-configs/ssh_movil.pub
+
+# .env con IPs, contraseñas y hashes
+.env
+
+# Datos en runtime de los contenedores
+termix/data/
+wg-easy/
+
+# Dependencias y builds locales
+tools/
+termix-app/node_modules/
+termix-app/dist/
+
+# Logs
+*.log

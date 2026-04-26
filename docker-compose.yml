@@ -1,0 +1,24 @@
+services:
+
+  # ─────────────────────────────────────────────
+  # Termix — SSH client manager autohospedado
+  # Acceso: http://10.8.0.1:8080  (solo desde VPN WireGuard)
+  # Desde Windows: http://localhost:8080 (solo LAN)
+  # ─────────────────────────────────────────────
+  termix:
+    image: termix:local
+    container_name: termix
+    restart: unless-stopped
+    volumes:
+      - /mnt/d/selfhosted/termix/data:/app/data
+    ports:
+      - "0.0.0.0:8080:8080/tcp"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:8080"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+networks:
+  default:
+    name: selfhosted-net

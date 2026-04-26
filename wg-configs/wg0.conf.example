@@ -1,0 +1,11 @@
+[Interface]
+# IP del servidor dentro de la VPN
+Address = 10.8.0.1/24
+ListenPort = 51820
+PrivateKey = <SERVER_PRIVATE_KEY>
+
+[Peer]
+# Peer: Móvil
+PublicKey = <MOBILE_PUBLIC_KEY>
+PresharedKey = <PRESHARED_KEY>
+AllowedIPs = 10.8.0.2/32
